@@ -12,7 +12,7 @@ body {
     height: 100%;
 }
 html {
-    background: url('/resources/EarthMoonRemastered1080.jpg');
+    background: url('/resources/EarthMoonRemastered1080.webp');
     background-attachment: fixed;
     background-position: 15%;
     background-size: cover;
@@ -21,12 +21,15 @@ html {
     height: 100%;
     padding: 0px;
 }
-.blueButton {
+.copyrightNotice {
+    bottom: 0vh;
+    display: block;
+    position: absolute;
+}
+.calciteButton {
     background-color: #3381f550;
-    border-color: #3381F5;
-    border-radius: 15px 15px 0px 0px;
-    border-style: solid;
-    border-width: 5px;
+    border-radius: 15px;
+    box-shadow:0px 0px 0px 3px #3381f5 inset;
     color: #F5F5F5;
     font-size: 35px;
     font-weight: bold;
@@ -37,42 +40,18 @@ html {
     transition-duration: 0.2s;
     width: 350px;
 }
-.blueButton:hover {
-    background-color: #14408050;
-    border-color: #144080;
-    color: #F5F5F5;
-}
-.blueButton:visited {
-    color: #F5F5F5;
-}
-.curseButton {
-    background-color: #f1643650;
-    border-color: #f16436;
-    border-style: solid;
+.calciteButton:hover {
     border-width: 5px;
-    color: #F5F5F5;
-    font-size: 35px;
-    font-weight: bold;
-    margin-bottom: 10px;
-    padding: 10px;
-    text-align: center;
-    text-decoration: none;
-    transition-duration: 0.2s;
-    width: 350px;
-}
-.curseButton:hover {
-    background-color: #7d301650;
-    border-color: #7d3016;
+    box-shadow:0px 0px 0px 7px #3381f5 inset;
     color: #F5F5F5;
 }
-.curseButton:visited {
+.calciteButton:visited {
     color: #F5F5F5;
 }
-.greenButton {
+.craftButton {
     background-color: #1e911450;
-    border-color: #1e9114;;
-    border-style: solid;
-    border-width: 5px;
+    border-radius: 15px;
+    box-shadow:0px 0px 0px 3px #1e9114 inset;
     color: #F5F5F5;
     font-size: 35px;
     font-weight: bold;
@@ -83,19 +62,18 @@ html {
     transition-duration: 0.2s;
     width: 350px;
 }
-.greenButton:hover {
-    background-color: #14421050;
-    border-color: #144210;
-    color: #F5F5F5;
-}
-.greenButton:visited {
-    color: #F5F5F5;
-}
-.rinthButton {
-    background-color: #1bd96850;
-    border-color: #1bd968;
-    border-style: solid;
+.craftButton:hover {
     border-width: 5px;
+    box-shadow:0px 0px 0px 7px #1e9114 inset;
+    color: #F5F5F5;
+}
+.craftButton:visited {
+    color: #F5F5F5;
+}
+.otherButton {
+    background-color: #ecb41a50;
+    border-radius: 15px;
+    box-shadow:0px 0px 0px 3px #ecb41a inset;
     color: #F5F5F5;
     font-size: 35px;
     font-weight: bold;
@@ -106,44 +84,109 @@ html {
     transition-duration: 0.2s;
     width: 350px;
 }
-.rinthButton:hover {
-    background-color: #17633650;
-    border-color: #176336;
+.otherButton:hover {
+    border-width: 5px;
+    box-shadow:0px 0px 0px 7px #ecb41a inset;
     color: #F5F5F5;
 }
-.rinthButton:visited {
+.otherButton:visited {
     color: #F5F5F5;
 }
-.redButton {
+.aboutButton {
     background-color: #b51f1f50;
-    border-color: #b51f1f;
-    border-radius: 0px 0px 15px 15px;
-    border-style: solid;
-    border-width: 5px;
+    border-radius: 15px;
+    box-shadow:0px 0px 0px 3px #b51f1f inset;
     color: #F5F5F5;
     font-size: 35px;
     font-weight: bold;
+    margin-bottom: 10px;
     padding: 10px;
     text-align: center;
     text-decoration: none;
     transition-duration: 0.2s;
     width: 350px;
 }
-.redButton:hover {
-    background-color: #7a141450;
-    border-color: #7a1414;
+.aboutButton:hover {
+    border-width: 5px;
+    box-shadow:0px 0px 0px 7px #b51f1f inset;
     color: #F5F5F5;
 }
-.redButton:visited {
+.aboutButton:visited {
+    color: #F5F5F5;
+}
+.labyrinthButton {
+    background-color: #1bd06c50;
+    border-radius: 15px;
+    box-shadow:0px 0px 0px 3px #1bd06c inset;
+    color: #F5F5F5;
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    padding: 10px;
+    text-align: center;
+    text-decoration: none;
+    transition-duration: 0.2s;
+    width: 350px;
+}
+.labyrinthButton:hover {
+    border-width: 5px;
+    box-shadow:0px 0px 0px 7px #1bd06c inset;
+    color: #F5F5F5;
+}
+.labyrinthButton:visited {
+    color: #F5F5F5;
+}
+.githubButton {
+    background-color: #55208650;
+    border-radius: 15px;
+    box-shadow:0px 0px 0px 3px #552086 inset;
+    color: #F5F5F5;
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    padding: 10px;
+    text-align: center;
+    text-decoration: none;
+    transition-duration: 0.2s;
+    width: 350px;
+}
+.githubButton:hover {
+    border-width: 5px;
+    box-shadow:0px 0px 0px 7px #552086 inset;
+    color: #F5F5F5;
+}
+.githubButton:visited {
+    color: #F5F5F5;
+}
+.musicButton {
+    background-color: #df5b0f50;
+    border-radius: 15px;
+    box-shadow:0px 0px 0px 3px #df5b0f inset;
+    color: #F5F5F5;
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    padding: 10px;
+    text-align: center;
+    text-decoration: none;
+    transition-duration: 0.2s;
+    width: 350px;
+}
+.musicButton:hover {
+    border-width: 5px;
+    box-shadow:0px 0px 0px 7px #df5b0f inset;
+    color: #F5F5F5;
+}
+.musicButton:visited {
     color: #F5F5F5;
 }
 .redContainer {
     background-color: #101010;
-    border-color: #b51f1f;
     border-radius: 15px;
-    border-style: solid;
-    border-width: 5px;
+    box-shadow:0px 0px 0px 3px #b51f1f inset;
     font-size: 25px;
+    line-height: 1.5;
+    margin-bottom: 10px;
     width: 700px;
     padding: 10px;
     padding-left: 30px;
@@ -154,32 +197,9 @@ html {
     align-items: center;
     display: flex;
     flex-direction: column;
-    height: 100%;
+    height: 95%;
     justify-content: center;
 }
 .invisibleSpacer {
     padding: 10px;
-}
-.yellowButton {
-    background-color: #f8790950;
-    border-color: #f87909;
-    border-style: solid;
-    border-width: 5px;
-    color: #F5F5F5;
-    font-size: 35px;
-    font-weight: bold;
-    margin-bottom: 10px;
-    padding: 10px;
-    text-align: center;
-    text-decoration: none;
-    transition-duration: 0.2s;
-    width: 350px;
-}
-.yellowButton:hover {
-    background-color: #713d1050;
-    border-color: #713d10;
-    color: #F5F5F5;
-}
-.yellowButton:visited {
-    color: #F5F5F5;
 }
