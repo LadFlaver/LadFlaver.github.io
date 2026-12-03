@@ -1,3 +1,5 @@
+/*Standard Elements*/
+
 a {
     color:#3381F5;
     transition-duration: 0.2s;
@@ -12,20 +14,48 @@ body {
     height: 100%;
 }
 html {
-    background: url('/resources/EarthMoonRemastered1080.webp');
+    background: url('/resources/EarthMoonRemastered1080lossy.webp');
     background-attachment: fixed;
     background-position: 15%;
     background-size: cover;
     color:#F5F5F5;
     font-family:Arial;
-    height: 100%;
-    padding: 0px;
+    height: 98vh;
 }
+
+/*Basic Custom Stuff*/
+
 .copyrightNotice {
     bottom: 0vh;
     display: block;
     position: absolute;
 }
+.flexPage {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    justify-content: center;
+}
+.invisibleSpacer {
+    padding: 10px;
+}
+.redContainer {
+    background-color: #101010;
+    border-radius: 15px;
+    box-shadow:0px 0px 0px 3px #b51f1f inset;
+    font-size: 25px;
+    line-height: 1.5;
+    margin-bottom: 10px;
+    padding: 10px;
+    padding-left: 30px;
+    padding-right: 30px;
+    text-align: left;
+    width: 700px;
+}
+
+/*Buttons*/
+
 .calciteButton {
     background-color: #3381f550;
     border-bottom-style: solid;
@@ -40,17 +70,19 @@ html {
     padding: 10px;
     text-align: center;
     text-decoration: none;
-    transition-duration: 0.2s;
+    transition: box-shadow 0.2s;
     width: 350px;
 }
 .calciteButton:hover {
-    box-shadow:0px 0px 0px 5px #3381f5 inset;
+    box-shadow:0px 0px 0px 6px #3381f5 inset;
     color: #F5F5F5;
+    outline: #F5F5F5;
+    outline-style: solid;
+    outline-width: 2px;
 }
 .calciteButton:active {
     border-bottom-style: none;
     margin-top: 5px;
-    transition-duration: 0s;
 }
 .calciteButton:visited {
     color: #F5F5F5;
@@ -69,18 +101,20 @@ html {
     padding: 10px;
     text-align: center;
     text-decoration: none;
-    transition-duration: 0.2s;
+    transition: box-shadow 0.2s;
     width: 350px;
 }
 .craftButton:hover {
     border-width: 5px;
-    box-shadow:0px 0px 0px 5px #1e9114 inset;
+    box-shadow:0px 0px 0px 6px #1e9114 inset;
     color: #F5F5F5;
+    outline: #F5F5F5;
+    outline-style: solid;
+    outline-width: 2px;
 }
 .craftButton:active {
     border-bottom-style: none;
     margin-top: 5px;
-    transition-duration: 0s;
 }
 .craftButton:visited {
     color: #F5F5F5;
@@ -99,18 +133,20 @@ html {
     padding: 10px;
     text-align: center;
     text-decoration: none;
-    transition-duration: 0.2s;
+    transition: box-shadow 0.2s;
     width: 350px;
 }
 .otherButton:hover {
     border-width: 5px;
-    box-shadow:0px 0px 0px 5px #ecb41a inset;
+    box-shadow:0px 0px 0px 6px #ecb41a inset;
     color: #F5F5F5;
+    outline: #F5F5F5;
+    outline-style: solid;
+    outline-width: 2px;
 }
 .otherButton:active {
     border-bottom-style: none;
     margin-top: 5px;
-    transition-duration: 0s;
 }
 .otherButton:visited {
     color: #F5F5F5;
@@ -129,18 +165,20 @@ html {
     padding: 10px;
     text-align: center;
     text-decoration: none;
-    transition-duration: 0.2s;
+    transition: box-shadow 0.2s;
     width: 350px;
 }
 .aboutButton:hover {
     border-width: 5px;
-    box-shadow:0px 0px 0px 5px #b51f1f inset;
+    box-shadow:0px 0px 0px 6px #b51f1f inset;
     color: #F5F5F5;
+    outline: #F5F5F5;
+    outline-style: solid;
+    outline-width: 2px;
 }
 .aboutButton:active {
     border-bottom-style: none;
     margin-top: 5px;
-    transition-duration: 0s;
 }
 .aboutButton:visited {
     color: #F5F5F5;
@@ -159,18 +197,20 @@ html {
     padding: 10px;
     text-align: center;
     text-decoration: none;
-    transition-duration: 0.2s;
+    transition: box-shadow 0.2s;
     width: 350px;
 }
 .labyrinthButton:hover {
     border-width: 5px;
-    box-shadow:0px 0px 0px 5px #1bd06c inset;
+    box-shadow:0px 0px 0px 6px #1bd06c inset;
     color: #F5F5F5;
+    outline: #F5F5F5;
+    outline-style: solid;
+    outline-width: 2px;
 }
 .labyrinthButton:active {
     border-bottom-style: none;
     margin-top: 5px;
-    transition-duration: 0s;
 }
 .labyrinthButton:visited {
     color: #F5F5F5;
@@ -189,18 +229,20 @@ html {
     padding: 10px;
     text-align: center;
     text-decoration: none;
-    transition-duration: 0.2s;
+    transition: box-shadow 0.2s;
     width: 350px;
 }
 .githubButton:hover {
     border-width: 5px;
-    box-shadow:0px 0px 0px 5px #552086 inset;
+    box-shadow:0px 0px 0px 6px #552086 inset;
     color: #F5F5F5;
+    outline: #F5F5F5;
+    outline-style: solid;
+    outline-width: 2px;
 }
 .githubButton:active {
     border-bottom-style: none;
     margin-top: 5px;
-    transition-duration: 0s;
 }
 .githubButton:visited {
     color: #F5F5F5;
@@ -219,42 +261,22 @@ html {
     padding: 10px;
     text-align: center;
     text-decoration: none;
-    transition-duration: 0.2s;
+    transition: box-shadow 0.2s;
     width: 350px;
 }
 .musicButton:hover {
     border-width: 5px;
-    box-shadow:0px 0px 0px 5px #df5b0f inset;
+    box-shadow:0px 0px 0px 6px #df5b0f inset;
     color: #F5F5F5;
+    outline: #F5F5F5;
+    outline-style: solid;
+    outline-width: 2px;
 }
 .musicButton:active {
     border-bottom-style: none;
     margin-top: 5px;
-    transition-duration: 0s;
 }
 .musicButton:visited {
     color: #F5F5F5;
 }
-.redContainer {
-    background-color: #101010;
-    border-radius: 15px;
-    box-shadow:0px 0px 0px 3px #b51f1f inset;
-    font-size: 25px;
-    line-height: 1.5;
-    margin-bottom: 10px;
-    width: 700px;
-    padding: 10px;
-    padding-left: 30px;
-    padding-right: 30px;
-    text-align: left;
-}
-.flexPage {
-    align-items: center;
-    display: flex;
-    flex-direction: column;
-    height: 95%;
-    justify-content: center;
-}
-.invisibleSpacer {
-    padding: 10px;
-}
+
