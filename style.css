@@ -28,6 +28,9 @@ html {
 }
 .calciteButton {
     background-color: #3381f550;
+    border-bottom-style: solid;
+    border-color: #1a2694;
+    border-width: 5px;
     border-radius: 15px;
     box-shadow:0px 0px 0px 3px #3381f5 inset;
     color: #F5F5F5;
@@ -42,7 +45,7 @@ html {
 }
 .calciteButton:hover {
     border-width: 5px;
-    box-shadow:0px 0px 0px 7px #3381f5 inset;
+    box-shadow:0px 0px 0px 5px #3381f5 inset;
     color: #F5F5F5;
 }
 .calciteButton:visited {
@@ -50,6 +53,9 @@ html {
 }
 .craftButton {
     background-color: #1e911450;
+    border-bottom-style: solid;
+    border-color: #073f23;
+    border-width: 5px;
     border-radius: 15px;
     box-shadow:0px 0px 0px 3px #1e9114 inset;
     color: #F5F5F5;
@@ -64,7 +70,7 @@ html {
 }
 .craftButton:hover {
     border-width: 5px;
-    box-shadow:0px 0px 0px 7px #1e9114 inset;
+    box-shadow:0px 0px 0px 5px #1e9114 inset;
     color: #F5F5F5;
 }
 .craftButton:visited {
@@ -72,6 +78,9 @@ html {
 }
 .otherButton {
     background-color: #ecb41a50;
+    border-bottom-style: solid;
+    border-color: #724809;
+    border-width: 5px;
     border-radius: 15px;
     box-shadow:0px 0px 0px 3px #ecb41a inset;
     color: #F5F5F5;
@@ -86,7 +95,7 @@ html {
 }
 .otherButton:hover {
     border-width: 5px;
-    box-shadow:0px 0px 0px 7px #ecb41a inset;
+    box-shadow:0px 0px 0px 5px #ecb41a inset;
     color: #F5F5F5;
 }
 .otherButton:visited {
@@ -94,6 +103,9 @@ html {
 }
 .aboutButton {
     background-color: #b51f1f50;
+    border-bottom-style: solid;
+    border-color: #4e0b1f;
+    border-width: 5px;
     border-radius: 15px;
     box-shadow:0px 0px 0px 3px #b51f1f inset;
     color: #F5F5F5;
@@ -108,7 +120,7 @@ html {
 }
 .aboutButton:hover {
     border-width: 5px;
-    box-shadow:0px 0px 0px 7px #b51f1f inset;
+    box-shadow:0px 0px 0px 5px #b51f1f inset;
     color: #F5F5F5;
 }
 .aboutButton:visited {
@@ -116,6 +128,9 @@ html {
 }
 .labyrinthButton {
     background-color: #1bd06c50;
+    border-bottom-style: solid;
+    border-color: #094e43;
+    border-width: 5px;
     border-radius: 15px;
     box-shadow:0px 0px 0px 3px #1bd06c inset;
     color: #F5F5F5;
@@ -130,7 +145,7 @@ html {
 }
 .labyrinthButton:hover {
     border-width: 5px;
-    box-shadow:0px 0px 0px 7px #1bd06c inset;
+    box-shadow:0px 0px 0px 5px #1bd06c inset;
     color: #F5F5F5;
 }
 .labyrinthButton:visited {
@@ -138,6 +153,9 @@ html {
 }
 .githubButton {
     background-color: #55208650;
+    border-bottom-style: solid;
+    border-color: #2a0a2e;
+    border-width: 5px;
     border-radius: 15px;
     box-shadow:0px 0px 0px 3px #552086 inset;
     color: #F5F5F5;
@@ -152,7 +170,7 @@ html {
 }
 .githubButton:hover {
     border-width: 5px;
-    box-shadow:0px 0px 0px 7px #552086 inset;
+    box-shadow:0px 0px 0px 5px #552086 inset;
     color: #F5F5F5;
 }
 .githubButton:visited {
@@ -160,6 +178,9 @@ html {
 }
 .musicButton {
     background-color: #df5b0f50;
+    border-bottom-style: solid;
+    border-color: #5c1a0f;
+    border-width: 5px;
     border-radius: 15px;
     box-shadow:0px 0px 0px 3px #df5b0f inset;
     color: #F5F5F5;
@@ -174,7 +195,7 @@ html {
 }
 .musicButton:hover {
     border-width: 5px;
-    box-shadow:0px 0px 0px 7px #df5b0f inset;
+    box-shadow:0px 0px 0px 5px #df5b0f inset;
     color: #F5F5F5;
 }
 .musicButton:visited {
