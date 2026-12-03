@@ -29,7 +29,7 @@ html {
 .calciteButton {
     background-color: #3381f550;
     border-bottom-style: solid;
-    border-color: #1a2694;
+    border-color: #272f7a;
     border-width: 5px;
     border-radius: 15px;
     box-shadow:0px 0px 0px 3px #3381f5 inset;
@@ -44,9 +44,13 @@ html {
     width: 350px;
 }
 .calciteButton:hover {
-    border-width: 5px;
     box-shadow:0px 0px 0px 5px #3381f5 inset;
     color: #F5F5F5;
+}
+.calciteButton:active {
+    border-bottom-style: none;
+    margin-top: 5px;
+    transition-duration: 0s;
 }
 .calciteButton:visited {
     color: #F5F5F5;
@@ -73,6 +77,11 @@ html {
     box-shadow:0px 0px 0px 5px #1e9114 inset;
     color: #F5F5F5;
 }
+.craftButton:active {
+    border-bottom-style: none;
+    margin-top: 5px;
+    transition-duration: 0s;
+}
 .craftButton:visited {
     color: #F5F5F5;
 }
@@ -97,6 +106,11 @@ html {
     border-width: 5px;
     box-shadow:0px 0px 0px 5px #ecb41a inset;
     color: #F5F5F5;
+}
+.otherButton:active {
+    border-bottom-style: none;
+    margin-top: 5px;
+    transition-duration: 0s;
 }
 .otherButton:visited {
     color: #F5F5F5;
@@ -123,6 +137,11 @@ html {
     box-shadow:0px 0px 0px 5px #b51f1f inset;
     color: #F5F5F5;
 }
+.aboutButton:active {
+    border-bottom-style: none;
+    margin-top: 5px;
+    transition-duration: 0s;
+}
 .aboutButton:visited {
     color: #F5F5F5;
 }
@@ -147,6 +166,11 @@ html {
     border-width: 5px;
     box-shadow:0px 0px 0px 5px #1bd06c inset;
     color: #F5F5F5;
+}
+.labyrinthButton:active {
+    border-bottom-style: none;
+    margin-top: 5px;
+    transition-duration: 0s;
 }
 .labyrinthButton:visited {
     color: #F5F5F5;
@@ -173,6 +197,11 @@ html {
     box-shadow:0px 0px 0px 5px #552086 inset;
     color: #F5F5F5;
 }
+.githubButton:active {
+    border-bottom-style: none;
+    margin-top: 5px;
+    transition-duration: 0s;
+}
 .githubButton:visited {
     color: #F5F5F5;
 }
@@ -197,6 +226,11 @@ html {
     border-width: 5px;
     box-shadow:0px 0px 0px 5px #df5b0f inset;
     color: #F5F5F5;
+}
+.musicButton:active {
+    border-bottom-style: none;
+    margin-top: 5px;
+    transition-duration: 0s;
 }
 .musicButton:visited {
     color: #F5F5F5;
